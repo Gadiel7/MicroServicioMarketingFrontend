@@ -3,6 +3,7 @@ Descripción del proyecto
 
 MicroServicioMarketing es un microservicio web desarrollado como parte de un sistema de gestión de estudiantes.
 El frontend, construido en React, permite a los usuarios interactuar con la base de datos de estudiantes mediante un formulario dinámico y una tabla de registro.
+<img width="2535" height="1102" alt="image" src="https://github.com/user-attachments/assets/c6bec0ce-08b1-4e69-b416-ff69198d5b91" />
 
 Con esta interfaz, los usuarios pueden:
 
